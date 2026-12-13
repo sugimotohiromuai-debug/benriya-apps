@@ -1,0 +1,38 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:#fff7e0;color:#232a5e;line-height:1.6}
+.wrap{max-width:480px;margin:0 auto;padding:0 16px 48px}
+header.site{text-align:center;padding:14px;font-weight:800;font-size:14px}
+header.site a{color:#232a5e;text-decoration:none}
+.hero{background:linear-gradient(160deg,#ffe9a8,#ffd1dc);border:3px solid #232a5e;border-radius:28px;padding:24px 18px;text-align:center;box-shadow:0 6px 0 #232a5e}
+.hero .icon{width:88px;height:88px;border-radius:22px;border:3px solid #232a5e}
+.hero h1{font-size:32px;line-height:1.25;margin:12px 0 6px}
+.hero .lead{font-weight:700;font-size:16px}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.badge{background:#fff;border:2px solid #232a5e;border-radius:999px;padding:4px 12px;font-weight:800;font-size:13px}
+.cta{display:block;background:#ff5c7a;color:#fff;font-weight:900;font-size:18px;text-decoration:none;border:3px solid #232a5e;border-radius:999px;padding:14px;box-shadow:0 5px 0 #232a5e;margin-top:8px}
+.cta-note{font-size:12px;margin-top:8px;font-weight:700}
+h2{font-size:24px;text-align:center;margin:36px 0 14px}
+h2 .hl{background:linear-gradient(transparent 60%,#ffe066 60%)}
+.chara-row{display:flex;align-items:center;gap:12px;background:#fff;border:3px solid #232a5e;border-radius:24px;padding:14px;box-shadow:0 5px 0 #232a5e}
+.chara-row img{width:110px;border-radius:18px}
+.bubble{background:#e8f6ff;border:2px solid #232a5e;border-radius:18px;padding:12px;font-weight:800;font-size:15px}
+.shots{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory}
+.shot{flex:0 0 62%;scroll-snap-align:center;text-align:center}
+.shot img{width:100%;border:3px solid #232a5e;border-radius:24px;box-shadow:0 5px 0 #232a5e}
+.shot figcaption{font-weight:900;margin-top:8px;font-size:15px}
+.shot p{font-size:13px;font-weight:700;color:#555a85}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.feat{background:#fff;border:3px solid #232a5e;border-radius:22px;padding:16px 12px;text-align:center;box-shadow:0 5px 0 #232a5e}
+.feat .big{font-size:30px;font-weight:900;color:#ff5c7a}
+.feat .t{font-weight:900;font-size:15px}
+.feat p{font-size:12px;font-weight:700;color:#555a85}
+.feat:nth-child(2) .big{color:#0e8a7b}.feat:nth-child(3) .big{color:#f39c12}.feat:nth-child(4) .big{color:#5b6cff}
+.steps{display:flex;flex-direction:column;gap:10px}
+.step{display:flex;align-items:center;gap:12px;background:#fff;border:3px solid #232a5e;border-radius:20px;padding:12px 14px;font-weight:800;box-shadow:0 4px 0 #232a5e}
+.step .n{background:#232a5e;color:#fff;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;flex:0 0 34px}
+.article-link{display:block;background:#232a5e;color:#fff;border-radius:22px;padding:18px;text-decoration:none;font-weight:900;font-size:16px;text-align:center;box-shadow:0 5px 0 #ff5c7a}
+footer{text-align:center;font-size:12px;color:#555a85;margin-top:36px;font-weight:700}
+.kicker{display:inline-block;background:#232a5e;color:#ffe066;border-radius:999px;padding:3px 14px;font-weight:900;font-size:13px}
+.point{background:#fff;border:3px solid #232a5e;border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:0 5px 0 #232a5e}
+.point h3{font-size:18px;margin-bottom:4px}
+.point p{font-size:14px;font-weight:700;color:#3c4170}
