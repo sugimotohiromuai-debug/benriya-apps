@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3ベットされたら何をコールする？ポジションとスタックで答えが変わる理由｜ポーカーGTO検定</title>
+<meta name="description" content="3ベットへのコール・フォールドは、ポジション・スタック・相手レンジで変わります。同じハンドでも答えが逆になる理由を具体例で解説します。">
+<link rel="canonical" href="https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/articles/02_3bet-call-fold.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="3ベットされたら何をコールする？ポジションとスタックで答えが変わる理由">
+<meta property="og:description" content="3ベットへのコール・フォールドは、ポジション・スタック・相手レンジで変わります。同じハンドでも答えが逆になる理由を具体例で解説します。">
+<meta property="og:url" content="https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/articles/02_3bet-call-fold.html">
+<meta name="twitter:card" content="summary">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;background:#0d3b2e;color:#fdf6e3;line-height:1.8}
+main{max-width:760px;margin:0 auto;padding:24px 20px 48px}
+h1{font-size:1.6rem;line-height:1.4;color:#f5c542}h2{font-size:1.25rem;margin-top:2em;border-left:5px solid #f5c542;padding-left:.5em}h3{font-size:1.05rem;color:#f5c542}
+a{color:#ffd76a}strong{color:#fff}blockquote{border-left:4px solid #f5c542;margin:1em 0;padding:.2em 1em;background:rgba(255,255,255,.06)}
+.cta{background:#fdf6e3;color:#0d3b2e;border-radius:16px;padding:20px;margin-top:40px;text-align:center}
+.cta a.btn{display:inline-block;background:#0d3b2e;color:#f5c542;font-weight:bold;padding:12px 28px;border-radius:999px;text-decoration:none;margin-top:8px}
+.back{display:inline-block;margin-top:24px}
+@media(max-width:760px){h1{font-size:1.35rem}main{padding:16px 14px 40px}}
+</style>
+</head>
+<body>
+<main>
+<h1>3ベットされたら何をコールする？ポジションとスタックで答えが変わる理由</h1>
+<p>自分がレイズしたら、後ろから3ベットが返ってきた。手札は悪くない。コールすべきか、フォールドすべきか、あるいは4ベットすべきか。</p>
+<p>プリフロップのオープンレンジ表を覚えていても、この場面では答えが出ません。オープンレンジは「最初に開く手」の表であり、「3ベットを受けたときに続ける手」の表ではないからです。ここでは、判断を分ける3つの条件を整理します。</p>
+<h2>条件1：ポジションが、コールの価値を大きく変える</h2>
+<p>同じ A♠ J♠ でも、状況で価値は変わります。</p>
+<p>自分がボタン（BTN）からオープンし、ビッグブラインド（BB）から3ベットされた場合、コールすればフロップ以降も後ろから行動できます。相手のチェックを見てからベットでき、強い手ではポットを大きくし、弱い手では安く降りられます。この「後手の有利さ」が、コールレンジを広げます。</p>
+<p>一方、自分がアンダーザガン（UTG）からオープンし、ボタンから3ベットされた場合は逆です。コールしてもフロップ以降はずっと先に行動しなければならず、相手に情報を与え続けます。同じ A♠ J♠ でも、UTG対BTNの3ベットではフォールド寄りになることがあります。</p>
+<p>一般に、3ベットへのコールは「インポジションで広く、アウトオブポジションで狭く」が基本です。特にアウトオブポジションでは、中途半端な手でコールすると、フロップ以降に難しい判断を繰り返すことになります。</p>
+<h2>条件2：スタックが浅いと、投機的ハンドは価値が下がる</h2>
+<p>スーテッドコネクターや小さなポケットペアのような「当たれば大きい」手は、残りスタックが深いときに価値を持ちます。</p>
+<p>例えば 7♠ 6♠ で3ベットにコールする場合、狙いはストレートやフラッシュ、ツーペアなどの強い完成形です。スタックが100bbあれば、当たったときに相手から大きく取れる可能性があります。しかしスタックが40bbしかなければ、完成しても取れる上限が小さく、コール価格に見合わなくなります。</p>
+<p>逆に、スタックが浅い場面では、A♠ K♠ や大きなポケットペアのように、プリフロップでオールインまで進める手の価値が相対的に上がります。40bbでは、3ベットに対して4ベットオールインが現実的な選択肢になる手も増えます。</p>
+<p>つまり、スタックの深さは「コールしてフロップを見る手」と「プリフロップで決着させる手」の境界を動かします。</p>
+<h2>条件3：相手の3ベットレンジが広いか狭いか</h2>
+<p>相手がどんな手で3ベットしてくるかも重要です。</p>
+<p>相手が A♠ A♥ や K♠ K♥ のような最強クラスでしか3ベットしないタイプなら、こちらのコールレンジはかなり絞る必要があります。逆に、相手がブラフ3ベットを混ぜてくるタイプなら、こちらの手の勝率は上がり、コールや4ベットの価値も上がります。</p>
+<p>ただし、「相手はブラフが多いはず」と根拠なく決めつけるのは危険です。観察できた頻度や、そのポジションで3ベットするのが自然かどうかを材料にしましょう。特に初心者同士のゲームでは、3ベットが強い手に偏っていることが少なくありません。</p>
+<h2>同じハンドで、答えが逆になる例</h2>
+<p>整理すると、判断は次のように分かれます。</p>
+<ul>
+<li><strong>BTNでオープン、BBから3ベット、スタック100bb</strong>：インポジションで深いため、スーテッドの強い手や中位のポケットペアなど、コールできる手は比較的多い</li>
+<li><strong>UTGでオープン、BTNから3ベット、スタック100bb</strong>：アウトオブポジションのため、コールは強い手に絞られ、多くはフォールドか4ベットに寄る</li>
+<li><strong>スタック40bbで3ベットを受けた場合</strong>：投機的ハンドのコール価値が下がり、強い手は4ベットオールイン寄りになる</li>
+</ul>
+<p>もちろん、これは一般的な傾向であり、相手のレンジ、レーキ、アンティの有無、トーナメントの賞金構造といった前提条件で最適な判断は変わります。大切なのは、「このハンドはコール」と暗記することではなく、前提条件を置いて理由を説明できることです。</p>
+<p>3ベット対応は、ポジションとスタックという2つの軸を意識するだけで、感覚的なコールが減っていきます。場面ごとに条件を変えて繰り返し判断する練習が、その感覚を育てます。</p>
+<hr>
+<h3>アプリのご案内</h3>
+<p>「ポーカーGTO検定」は、ポジションやスタックなどの前提条件を明示した場面を2〜4択で解く、10階級・全1,000問の検定形式アプリです。第1〜3階級は無料、第4〜10階級は買い切り¥980で解放され、サブスクリプションはありません。本試験は10問全問正解で昇格します。日本のApp Storeで配信中です（第1〜3階級は無料）。ダウンロードはこちら: <a href="https://apps.apple.com/jp/app/id6843531069">https://apps.apple.com/jp/app/id6843531069</a></p>
+<div class="cta">
+<p><strong style="color:#0d3b2e">ポーカーGTO検定</strong><br>10階級・全1,000問の場面別クイズで判断力を測る検定アプリ。第1〜3階級は無料、買い切り¥980で全階級解放、サブスクなし。</p>
+<a class="btn" href="https://apps.apple.com/jp/app/id6843531069">App Storeでダウンロード</a>
+</div>
+<a class="back" href="../index.html">← ポーカーGTO検定トップへ戻る</a>
+</main>
+</body>
+</html>
