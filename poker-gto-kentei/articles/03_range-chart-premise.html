@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>レンジ表を覚えたのに実戦で使えない理由｜表の“前提”が崩れる3つの場面｜ポーカーGTO検定</title>
+<meta name="description" content="オープンレンジ表は前提条件が合って初めて使えます。前にレイズがある、アンティがある、スタックが浅い場面で表が崩れる理由を解説します。">
+<link rel="canonical" href="https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/articles/03_range-chart-premise.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="レンジ表を覚えたのに実戦で使えない理由｜表の“前提”が崩れる3つの場面">
+<meta property="og:description" content="オープンレンジ表は前提条件が合って初めて使えます。前にレイズがある、アンティがある、スタックが浅い場面で表が崩れる理由を解説します。">
+<meta property="og:url" content="https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/articles/03_range-chart-premise.html">
+<meta name="twitter:card" content="summary">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;background:#0d3b2e;color:#fdf6e3;line-height:1.8}
+main{max-width:760px;margin:0 auto;padding:24px 20px 48px}
+h1{font-size:1.6rem;line-height:1.4;color:#f5c542}h2{font-size:1.25rem;margin-top:2em;border-left:5px solid #f5c542;padding-left:.5em}h3{font-size:1.05rem;color:#f5c542}
+a{color:#ffd76a}strong{color:#fff}blockquote{border-left:4px solid #f5c542;margin:1em 0;padding:.2em 1em;background:rgba(255,255,255,.06)}
+.cta{background:#fdf6e3;color:#0d3b2e;border-radius:16px;padding:20px;margin-top:40px;text-align:center}
+.cta a.btn{display:inline-block;background:#0d3b2e;color:#f5c542;font-weight:bold;padding:12px 28px;border-radius:999px;text-decoration:none;margin-top:8px}
+.back{display:inline-block;margin-top:24px}
+@media(max-width:760px){h1{font-size:1.35rem}main{padding:16px 14px 40px}}
+</style>
+</head>
+<body>
+<main>
+<h1>レンジ表を覚えたのに実戦で使えない理由｜表の“前提”が崩れる3つの場面</h1>
+<p>プリフロップのレンジ表を覚えたのに、実戦では「この手、表ではオープンだったはず」と迷ってしまう。そんな経験はないでしょうか。</p>
+<p>レンジ表そのものが間違っているわけではありません。多くのレンジ表は、特定の前提条件のもとで作られています。前提が崩れた場面で表をそのまま使うと、判断がずれていきます。ここでは、表が使えなくなる代表的な3つの場面を整理します。</p>
+<h2>レンジ表は「前提条件つきの答え」である</h2>
+<p>典型的なオープンレンジ表は、次のような前提で作られています。</p>
+<ul>
+<li>9人卓（または6人卓）で、自分より前に誰も参加していない</li>
+<li>スタックは100bb前後</li>
+<li>アンティなし、レーキは一定の想定</li>
+<li>後ろのプレイヤーは標準的な頻度で3ベットしてくる</li>
+</ul>
+<p>つまり表は、「この条件なら、この手を開くのがよい」という答えの集合です。条件が変われば、答えも変わります。表を覚えること自体は悪くありませんが、「なぜその手が入っているのか」を理解しないと、条件の変化に対応できません。</p>
+<h2>場面1：前にレイズが入っている</h2>
+<p>レンジ表が最も崩れるのは、前にレイズが入ったときです。</p>
+<p>UTGのオープンレンジに入っている手でも、UTGが既にレイズしている場面で、後ろのポジションからコールや3ベットをするかどうかは別の問題です。相手が強いレンジで開いている以上、こちらが続けられる手は、表のオープンレンジよりも強くなければなりません。</p>
+<p>例えば、ボタンで開ける手の範囲は広いですが、UTGのレイズに対してボタンからコールできる手は、それよりずっと狭くなります。「表でオープンできる手だから、レイズにもコールできる」と考えると、弱い手でポットに入り続けることになります。</p>
+<p>オープンレンジ、コールレンジ、3ベットレンジは、それぞれ別の表です。まず「今はどの判断をしているのか」を区別しましょう。</p>
+<h2>場面2：アンティがある</h2>
+<p>トーナメントでアンティが入ると、ポットに最初からチップが入っているため、レイズで奪える量が増えます。その分、オープンレンジは広くなり、ビッグブラインドのディフェンスも広くなります。</p>
+<p>アンティなし前提の表を、アンティありのトーナメントでそのまま使うと、開くべき手を降りすぎたり、守るべき場面で降りすぎたりします。逆に、キャッシュゲームでアンティあり前提の広いレンジを使うと、開きすぎになります。</p>
+<p>「ポットに最初からいくら入っているか」は、レンジの広さを決める重要な条件です。</p>
+<h2>場面3：スタックが浅い、または深すぎる</h2>
+<p>レンジ表の多くは100bb前後を前提にしています。スタックが浅くなると、判断は大きく変わります。</p>
+<p>スタックが20bb前後では、レイズしてフロップを見る余地が小さくなり、オールインかフォールドかという判断が中心になります。投機的ハンドでコールする価値は下がり、Aハイやポケットペアのような「そのまま勝負できる手」の価値が上がります。</p>
+<p>逆にスタックが深い場合は、当たったときに大きく取れるため、スーテッドコネクターなどの投機的ハンドの価値が上がります。ただし、相手も深い分、強い手同士の衝突で大きく負けるリスクも増えます。</p>
+<p>スタックの深さは、レンジの形そのものを変えます。表を使う前に、まず有効スタックを確認する習慣をつけましょう。</p>
+<h2>表の暗記から、場面判断へ</h2>
+<p>レンジ表は、学習の入口としては有用です。ただし実戦で必要なのは、表の再現ではなく、次の問いへの回答です。</p>
+<ul>
+<li>前に誰か参加しているか。そのレンジはどれくらい強いか</li>
+<li>アンティやレーキで、ポットの条件はどう変わっているか</li>
+<li>有効スタックは何bbか。フロップ以降にどれくらい残るか</li>
+<li>自分はインポジションか、アウトオブポジションか</li>
+</ul>
+<p>この条件を読み取って判断を調整できるようになると、表は「暗記するもの」から「考え方の土台」に変わります。前提条件で答えが変わることを前提に場面を解く練習が、その橋渡しになります。</p>
+<hr>
+<h3>アプリのご案内</h3>
+<p>「ポーカーGTO検定」は、前提条件を明示した場面判断を2〜4択で解く、10階級・全1,000問の検定形式アプリです。第1〜3階級は無料、第4〜10階級は買い切り¥980で解放され、サブスクリプションはありません。本試験は10問全問正解で昇格します。日本のApp Storeで配信中です（第1〜3階級は無料）。ダウンロードはこちら: <a href="https://apps.apple.com/jp/app/id6843531069">https://apps.apple.com/jp/app/id6843531069</a></p>
+<div class="cta">
+<p><strong style="color:#0d3b2e">ポーカーGTO検定</strong><br>10階級・全1,000問の場面別クイズで判断力を測る検定アプリ。第1〜3階級は無料、買い切り¥980で全階級解放、サブスクなし。</p>
+<a class="btn" href="https://apps.apple.com/jp/app/id6843531069">App Storeでダウンロード</a>
+</div>
+<a class="back" href="../index.html">← ポーカーGTO検定トップへ戻る</a>
+</main>
+</body>
+</html>
