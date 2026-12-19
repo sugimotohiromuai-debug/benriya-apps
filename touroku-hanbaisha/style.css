@@ -36,3 +36,5 @@ footer{text-align:center;font-size:12px;color:#555a85;margin-top:36px;font-weigh
 .point{background:#fff;border:3px solid #232a5e;border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:0 5px 0 #232a5e}
 .point h3{font-size:18px;margin-bottom:4px}
 .point p{font-size:14px;font-weight:700;color:#3c4170}
+
+.article-body p{font-weight:600;color:#3c4170;margin:12px 0}.article-body h2{text-align:left;font-size:21px}.article-body ul{margin:8px 0 8px 20px;font-weight:600;color:#3c4170}.faq{background:#fff;border:3px solid #232a5e;border-radius:22px;padding:16px;margin:12px 0;box-shadow:0 5px 0 #232a5e}.faq h3{font-size:16px}.faq p{font-size:14px;font-weight:600;color:#3c4170;margin-top:6px}.shots img{height:auto}
