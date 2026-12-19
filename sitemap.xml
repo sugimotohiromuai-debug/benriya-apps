@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/</loc></url>
-  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/</loc></url>
-  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-dokugaku.html</loc></url>
-  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-gakka-jitsugi.html</loc></url>
-  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-kakomon-app.html</loc></url>
-  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-study-time.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-dokugaku.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-gakka-jitsugi.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-kakomon-app.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-study-time.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-cbt-moshi.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-machigai-fukushu.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp2/</loc></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp2/article-dokugaku.html</loc></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp2/article-moshi.html</loc></url>
