@@ -36,3 +36,11 @@ footer{text-align:center;font-size:12px;color:#555a85;margin-top:36px;font-weigh
 .point{background:#fff;border:3px solid #232a5e;border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:0 5px 0 #232a5e}
 .point h3{font-size:18px;margin-bottom:4px}
 .point p{font-size:14px;font-weight:700;color:#3c4170}
+.shot img,.chara-row img{height:auto}
+.plans{width:100%;border:3px solid #232a5e;border-radius:22px;border-spacing:0;overflow:hidden;box-shadow:0 5px 0 #232a5e;background:white;text-align:left;font-size:14px;font-weight:700}
+.plans th,.plans td{padding:12px 10px}
+.plans th{width:31%;background:#e8f6ff;text-align:center;font-size:clamp(14px,3.8vw,16px);font-weight:900}
+.plans tr+tr th{background:#fff2bf}
+.plans tr+tr>*{border-top:2px solid #232a5e}
+.plans small{display:block;font-size:12px}
+.plans td{color:#3c4170}
