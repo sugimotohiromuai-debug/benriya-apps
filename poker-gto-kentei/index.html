@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ポーカーGTO検定｜10階級・全1,000問の場面判断クイズ</title>
+<meta name="description" content="テキサスホールデムの場面判断を10階級・全1,000問で鍛える日本語の検定アプリ「ポーカーGTO検定」。本試験10問全問正解で昇格。第1〜3階級は無料、第4〜10階級は買い切り¥980・サブスクなし。App Storeで配信中です。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="杉本ひろむ アプリ紹介">
+<meta property="og:title" content="ポーカーGTO検定｜あなたの判断力は第何階級？">
+<meta property="og:description" content="10階級・全1,000問の場面判断クイズ。本試験10問全問正解で昇格。買い切り¥980・サブスクなし。App Storeで配信中です。">
+<meta property="og:url" content="https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ポーカーGTO検定｜10階級・全1,000問の場面判断クイズ">
+<meta name="twitter:description" content="本試験10問全問正解で昇格する、日本語のポーカー検定アプリ。App Storeで配信中です。">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ポーカーGTO検定","applicationCategory":"EducationalApplication","operatingSystem":"iOS","downloadUrl":"https://apps.apple.com/jp/app/id6843531069","inLanguage":"ja","author":{"@type":"Person","name":"杉本ひろむ"},"description":"テキサスホールデムの場面判断を10階級・全1,000問で学ぶ検定形式の学習アプリ。App Storeで配信中。"}
+</script>
+<style>
+:root{--green:#0b6e4f;--dark:#073b2a;--gold:#f5b301;--cream:#fff8e6;--ink:#222;--muted:#5b6570;--card:#fff;--line:#e7e2d5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
+a{color:var(--green)}.wrap{max-width:1040px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,248,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;font-weight:800}
+.nav small{font-weight:700;color:var(--muted)}.badge{display:inline-block;background:var(--gold);color:#3d2c00;border-radius:999px;padding:4px 12px;font-size:.86rem;font-weight:900}
+.hero{background:radial-gradient(circle at 85% 15%,rgba(245,179,1,.35),transparent 32%),linear-gradient(145deg,#0b6e4f,#073b2a);color:#fff;padding:64px 0 72px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr.85fr;gap:40px;align-items:center}
+.eyebrow{font-weight:900;letter-spacing:.08em;color:#ffe08a}.hero h1{font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.15;margin:.2em 0}
+.hero p.lead{font-size:clamp(1.05rem,2.4vw,1.35rem);max-width:42em}
+.notice{background:#fff;color:var(--dark);border-left:8px solid var(--gold);border-radius:14px;padding:16px 18px;font-weight:900;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.points{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.points span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-weight:800}
+.table{background:#0a5c42;border:12px solid #6b3f1d;border-radius:50%;aspect-ratio:1.25;display:grid;place-items:center;text-align:center;padding:28px;box-shadow:inset 0 0 0 3px rgba(255,255,255,.15),0 24px 50px rgba(0,0,0,.25)}
+.cards{font-size:clamp(2.6rem,7vw,4.6rem);letter-spacing:.08em;line-height:1}.cards.red{color:#ffdddd}
+.dealer{display:inline-grid;place-items:center;width:76px;height:76px;border-radius:50%;background:#fff;color:var(--dark);font-weight:1000;border:5px solid var(--gold);margin-bottom:12px}
+section{padding:64px 0}h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.3;margin:0 0 14px}.sub{color:var(--muted);max-width:46em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 8px 24px rgba(60,45,0,.06)}
+.card.icon{font-size:2rem}.card h3{margin:.35em 0}.card p{margin:.3em 0;color:#444}
+.ranks{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:28px}
+.rank{background:#fff;border:1px solid var(--line);border-top:6px solid var(--green);border-radius:16px;padding:18px 14px;text-align:center}
+.rank b{display:block;font-size:1.08rem}.rank span{color:var(--muted);font-size:.9rem}.rank.no{font-size:.82rem;color:var(--green);font-weight:900}
+.exam{background:var(--dark);color:#fff;border-radius:28px;padding:clamp(26px,5vw,48px);display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
+.exam.big{font-size:clamp(2.6rem,7vw,5rem);font-weight:1000;color:var(--gold);line-height:1;text-align:center}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.price.card{padding:30px}.yen{font-size:2.6rem;font-weight:1000;color:var(--green)}
+ul.check{padding-left:1.2em}ul.check li{margin:.45em 0}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:12px 0}summary{font-weight:900;cursor:pointer}
+footer{background:#10251d;color:#dce9e2;padding:42px 0}footer a{color:#ffe08a}
+.small{font-size:.92rem;color:var(--muted)}.center{text-align:center}
+@media(max-width:760px){.hero-grid,.exam,.price{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.ranks{grid-template-columns:repeat(2,1fr)}.nav small{display:none}.table{max-width:420px;margin:auto;width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div>♠️ ポーカーGTO検定 <small>杉本ひろむ アプリ紹介</small></div><span class="badge">App Storeで配信中</span></div></header>
+<main>
+<section class="hero" style="padding-top:64px">
+<div class="wrap hero-grid">
+<div>
+<div class="eyebrow">テキサスホールデム 場面判断クイズ</div>
+<h1>あなたの判断力は、<br>第何階級？</h1>
+<p class="lead">「なんとなくコール」「降りられない」を、条件で考える力へ。10階級・全1,000問の場面別クイズで、プリフロップからトーナメントのICMまで、順番に突破していく日本語の検定アプリです。</p>
+<div class="notice">📣 App Storeで配信中です。第1〜3階級は無料で始められます。<br><a href="https://apps.apple.com/jp/app/id6843531069">App Storeで見る・ダウンロード</a></div>
+<div class="points"><span>10階級・全1,000問</span><span>本試験10問全問正解で昇格</span><span>買い切り¥980</span><span>サブスクなし</span></div>
+</div>
+<div class="table" aria-label="ポーカーテーブルのイメージ">
+<div><div class="dealer">RINA</div><div class="cards">A♠️ <span class="red">K♥️</span></div><p><strong>コール？ レイズ？ フォールド？</strong><br>場面ごとに、最善の一手を選ぼう。</p></div>
+</div>
+</div>
+</section>
+
+<section><div class="wrap">
+<h2>こんな悩み、ありませんか？</h2>
+<p class="sub">実戦の回数を増やすだけでは、同じ判断ミスを繰り返しがちです。大切なのは、場面ごとの「続ける条件」「降りる条件」を言語化することです。</p>
+<div class="grid">
+<article class="card"><div class="icon">🫣</div><h3>フォールドできない</h3><p>トップペアやドローを持つと降りられず、リバーまで払ってしまう。「強い手」と「続ける価値がある手」は別物です。</p></article>
+<article class="card"><div class="icon">📊</div><h3>レンジ表を覚えても使えない</h3><p>表の前提が崩れる場面で迷ってしまう。ポジション、スタック、相手のアクションをセットで判断する練習が必要です。</p></article>
+<article class="card"><div class="icon">🧭</div><h3>何から勉強すればいいか分からない</h3><p>プリフロップ、フロップ、ターン、リバー、トーナメント。学ぶ順番と到達度が見えないと、復習も続きません。</p></article>
+</div>
+</div></section>
+
+<section style="background:#fff"><div class="wrap">
+<h2>10階級を、順番に突破する検定形式</h2>
+<p class="sub">各階級100問、全1,000問。前の階級の本試験に合格すると、次の階級へ進めます。問題数で圧倒するのではなく、厳選した場面を階級順に解き切る達成感を大切にしました。</p>
+<div class="ranks">
+<div class="rank"><span class="no">第1階級</span><b>🌱 ルーキー</b><span>プリフロップの基礎</span></div>
+<div class="rank"><span class="no">第2階級</span><b>⚔️ チャレンジャー</b><span>プリフロップ</span></div>
+<div class="rank"><span class="no">第3階級</span><b>🎯 レギュラー</b><span>プリフロップ</span></div>
+<div class="rank"><span class="no">第4階級</span><b>🔥 グラインダー</b><span>プリフロップ応用</span></div>
+<div class="rank"><span class="no">第5階級</span><b>🂡 エース</b><span>フロップ中心</span></div>
+<div class="rank"><span class="no">第6階級</span><b>🦈 シャーク</b><span>フロップ中心</span></div>
+<div class="rank"><span class="no">第7階級</span><b>💥 クラッシャー</b><span>ターン</span></div>
+<div class="rank"><span class="no">第8階級</span><b>🧊 セミプロ</b><span>リバー</span></div>
+<div class="rank"><span class="no">第9階級</span><b>🏆 プロ</b><span>トーナメント・ICM</span></div>
+<div class="rank"><span class="no">第10階級</span><b>👑 レジェンド</b><span>トーナメント・ICM</span></div>
+</div>
+<p class="small">※ 問題は、スタックや想定レンジなどの前提条件を明示して作成しています。検証は継続しており、一部の問題は再検証のため本試験から外しています。本試験には、ソルバーによる検証を行っていない暫定評価の問題も含まれます。</p>
+</div></section>
+
+<section><div class="wrap">
+<div class="exam">
+<div><h2>本試験は10問。全問正解でのみ昇格。</h2><p>学習モードでじっくり考え、本試験では10問連続の判断に挑戦します。本試験中は正誤や解説を表示しないため、実戦に近い緊張感で実力を測れます。合格したら認定証も発行できます。</p></div>
+<div><div class="big">10/10</div><p class="center"><strong>全問正解で次の階級へ</strong></p></div>
+</div>
+</div></section>
+
+<section style="background:#fff"><div class="wrap">
+<h2>無料で始められて、続きは買い切り</h2>
+<p class="sub">月額課金の心配なく、自分のペースで進められます。</p>
+<div class="price">
+<article class="card"><h3>🌱 無料範囲</h3><div class="yen">¥0</div><ul class="check"><li>第1〜3階級（ルーキー〜レギュラー）</li><li>各階級100問・計300問</li><li>本試験への挑戦も可能</li></ul></article>
+<article class="card"><h3>👑 全解放（買い切り）</h3><div class="yen">¥980</div><ul class="check"><li>第4〜10階級をすべて解放</li><li>1回購入の買い切り</li><li>サブスクリプションなし・広告なし</li><li>購入後の回数制限なし</li></ul></article>
+</div>
+<p class="small">※ 価格は税込です。各階級のドリルと本試験は、前の階級の本試験に合格することで順次開始できます。購入・返金はAppleのApp Storeの規定に従います。</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>こんな人におすすめです</h2>
+<div class="grid">
+<article class="card"><div class="icon">🌱</div><h3>初心者〜中級者</h3><p>日本語の解説で、判断の理由まで確認したい人。英語のソルバー画面に疲れてしまった人にも。</p></article>
+<article class="card"><div class="icon">⏱️</div><h3>スキマ時間で練習したい人</h3><p>1問ずつ場面判断に集中できるので、短い時間でも「考える練習」を積み重ねられます。</p></article>
+<article class="card"><div class="icon">🏅</div><h3>到達度を見える形にしたい人</h3><p>階級と認定証で、今どこまで進んだかが一目で分かります。目標があると復習も続きます。</p></article>
+</div>
+<p class="small">※ 本アプリは学習・教育を目的としたクイズアプリです。実際のお金を賭ける機能はなく、勝敗や利益を保証するものではありません。</p>
+</div></section>
+
+<section style="background:#fff"><div class="wrap">
+<h2>よくある質問</h2>
+<details><summary>どこでダウンロードできますか？</summary><p>日本のApp Storeで配信中です。<a href="https://apps.apple.com/jp/app/id6843531069">App Storeの公開ページ</a>からダウンロードできます。第1〜3階級は無料です。</p></details>
+<details><summary>無料でどこまで遊べますか？</summary><p>第1〜3階級（各100問・計300問）を無料で利用できます。第4〜10階級は、買い切り¥980のアプリ内課金で解放されます。サブスクリプションはありません。</p></details>
+<details><summary>購入したら、すぐに第10階級から始められますか？</summary><p>いいえ。各階級のドリルと本試験は、前の階級の本試験に合格することで順次開始できます。購入により、合格済みの階級の次からすぐに進めます。</p></details>
+<details><summary>本試験はどのように昇格しますか？</summary><p>本試験は10問出題され、全問正解した場合のみ次の階級へ昇格します。本試験中は正誤・解説を表示しません。</p></details>
+<details><summary>アカウント登録や個人情報の送信はありますか？</summary><p>アカウント登録は不要です。学習記録は端末内に保存され、運営者のサーバーへ送信されることはありません。広告やトラッキングもありません。</p></details>
+</div></section>
+
+<section><div class="wrap center">
+<h2>まずは無料の第1階級から</h2>
+<p class="sub" style="margin:auto">ポーカーGTO検定はApp Storeで配信中です。第1〜3階級は無料、第4〜10階級は買い切り¥980・サブスクなしです。</p>
+<p><a class="badge" href="https://apps.apple.com/jp/app/id6843531069">App Storeでダウンロード</a></p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p><strong>ポーカーGTO検定</strong>（App Storeで配信中）</p>
+<p>運営者：杉本ひろむ<br>お問い合わせ：<a href="mailto:sugimotohiromu.ai@gmail.com">sugimotohiromu.ai@gmail.com</a></p>
+<p><a href="https://sugimotohiromuai-debug.github.io/poker-kentei-legal/terms.html">利用規約</a> ／ <a href="https://sugimotohiromuai-debug.github.io/poker-kentei-legal/privacy.html">プライバシーポリシー</a> ／ <a href="https://sugimotohiromuai-debug.github.io/benriya-apps/">杉本ひろむ アプリ紹介トップ</a></p>
+<p class="small" style="color:#b9cdc2">© 杉本ひろむ</p>
+</div></footer>
+
+<section style="max-width:760px;margin:0 auto;padding:0 20px 48px">
+<h2>ポーカー学習コラム</h2>
+<ul>
+<li><a href="articles/01_fold-dekinai.html">ポーカーでフォールドできない人へ｜“強い手”と“続ける価値がある手”は別です</a></li>
+<li><a href="articles/02_3bet-call-fold.html">3ベットされたら何をコールする？ポジションとスタックで答えが変わる理由</a></li>
+<li><a href="articles/03_range-chart-premise.html">レンジ表を覚えたのに実戦で使えない理由｜表の“前提”が崩れる3つの場面</a></li>
+<li><a href="articles/04_river-call-fold.html">リバーでコールかフォールドか｜相手のブラフが何割あれば受かるのか</a></li>
+<li><a href="articles/05_icm-bubble.html">バブルでコールが急に重くなる理由｜ICMと必要勝率を小さな賞金例で計算する</a></li>
+<li><a href="articles/06_app-comparison.html">ポーカー学習アプリは“問題数”で選ぶべきか｜サブスク型・座学型・検定型の違い</a></li>
+</ul>
+<p><a href="ポーカーGTO検定_紹介資料.pdf">アプリ紹介資料（PDF）</a></p>
+</section>
+</body>
+</html>
