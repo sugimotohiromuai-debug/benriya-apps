@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/</loc></url>
-  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/</loc></url>
-  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-dokugaku.html</loc></url>
-  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-gakka-jitsugi.html</loc></url>
-  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-kakomon-app.html</loc></url>
-  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-study-time.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-dokugaku.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-gakka-jitsugi.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-kakomon-app.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-study-time.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-cbt-moshi.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp3/article-machigai-fukushu.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp2/</loc></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp2/article-dokugaku.html</loc></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/fp2/article-moshi.html</loc></url>
@@ -83,6 +85,27 @@
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/dare-ni-mo-misenai/article-multi-device.html</loc></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/dare-ni-mo-misenai/article-photo-organize.html</loc></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/dare-ni-mo-misenai/article-cloud-vs-local.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/petmed/</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/petmed/dog-medication-double-dose.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/petmed/cat-vet-visit-record.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/petmed/vet-visit-preparation.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/petmed/multi-pet-medication.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/petmed/heartworm-prevention-record.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/petmed/senior-pet-medication.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/articles/01_fold-dekinai.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/articles/02_3bet-call-fold.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/articles/03_range-chart-premise.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/articles/04_river-call-fold.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/articles/05_icm-bubble.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/articles/06_app-comparison.html</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/poker-gto-kentei/%E3%83%9D%E3%83%BC%E3%82%AB%E3%83%BCGTO%E6%A4%9C%E5%AE%9A_%E7%B4%B9%E4%BB%8B%E8%B3%87%E6%96%99.pdf</loc></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/pachislot/article-border.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/pachislot/article-data-counter.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/pachislot/article-yame-doki.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/pachislot/article-shikin-kanri.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/pachislot/article-zone.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/pachislot/article-smartslo-beginner.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/touroku-hanbaisha/article-dokugaku-schedule.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/touroku-hanbaisha/article-chapter3.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://sugimotohiromuai-debug.github.io/benriya-apps/touroku-hanbaisha/article-kanpo.html</loc><lastmod>2026-12-19</lastmod></url>
