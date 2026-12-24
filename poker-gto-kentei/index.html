@@ -26,7 +26,7 @@
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--cream);line-height:1.75}
 a{color:var(--green)}.wrap{max-width:1040px;margin:auto;padding:0 20px}
 header{position:sticky;top:0;z-index:10;background:rgba(255,248,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;font-weight:800}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 20px;font-weight:800}
 .nav small{font-weight:700;color:var(--muted)}.badge{display:inline-block;background:var(--gold);color:#3d2c00;border-radius:999px;padding:4px 12px;font-size:.86rem;font-weight:900}
 .hero{background:radial-gradient(circle at 85% 15%,rgba(245,179,1,.35),transparent 32%),linear-gradient(145deg,#0b6e4f,#073b2a);color:#fff;padding:64px 0 72px;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.15fr.85fr;gap:40px;align-items:center}
@@ -52,10 +52,12 @@ details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:
 footer{background:#10251d;color:#dce9e2;padding:42px 0}footer a{color:#ffe08a}
 .small{font-size:.92rem;color:var(--muted)}.center{text-align:center}
 @media(max-width:760px){.hero-grid,.exam,.price{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.ranks{grid-template-columns:repeat(2,1fr)}.nav small{display:none}.table{max-width:420px;margin:auto;width:100%}}
+.tracks{display:grid;gap:8px;margin-top:10px}.tracks a{background:#e8f5ec;border-radius:10px;text-decoration:none;display:block;padding:10px 14px}.tracks a:hover,.tracks a:focus-visible{background:#ffefb7}.tracks span{display:block;font-size:13px;font-weight:500}.nav a{text-decoration:none}
+@media(max-width:420px){.nav{font-size:14px;gap:4px}.nav .badge{font-size:11px;padding-inline:8px}.hero{padding-top:28px!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><div>♠️ ポーカーGTO検定 <small>杉本ひろむ アプリ紹介</small></div><span class="badge">App Storeで配信中</span></div></header>
+<header><div class="wrap nav"><div>♠️ ポーカーGTO検定 <small>杉本ひろむ アプリ紹介</small></div><a class="badge" href="../index.html">アプリ一覧へ</a></div></header>
 <main>
 <section class="hero" style="padding-top:64px">
 <div class="wrap hero-grid">
@@ -63,7 +65,11 @@ footer{background:#10251d;color:#dce9e2;padding:42px 0}footer a{color:#ffe08a}
 <div class="eyebrow">テキサスホールデム 場面判断クイズ</div>
 <h1>あなたの判断力は、<br>第何階級？</h1>
 <p class="lead">「なんとなくコール」「降りられない」を、条件で考える力へ。10階級・全1,000問の場面別クイズで、プリフロップからトーナメントのICMまで、順番に突破していく日本語の検定アプリです。</p>
-<div class="notice">📣 App Storeで配信中です。第1〜3階級は無料で始められます。<br><a href="https://apps.apple.com/jp/app/id6843531069">App Storeで見る・ダウンロード</a></div>
+<div class="notice">第1〜3階級の300問は無料です。
+<div class="tracks">
+<a href="https://apps.apple.com/jp/app/id6843531069?ppid=f1abb730-5c76-4c65-aaa1-ca749cfc565a">基礎から学ぶ <span>初心者向けのApp Storeページへ ↗</span></a>
+<a href="https://apps.apple.com/jp/app/id6843531069?ppid=f1ba2d4d-a133-4025-86a1-5b93dd552ba0">トーナメントに備える <span>GTO・ICMのApp Storeページへ ↗</span></a>
+</div></div>
 <div class="points"><span>10階級・全1,000問</span><span>本試験10問全問正解で昇格</span><span>買い切り¥980</span><span>サブスクなし</span></div>
 </div>
 <div class="table" aria-label="ポーカーテーブルのイメージ">

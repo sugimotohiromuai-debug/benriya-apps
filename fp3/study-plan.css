@@ -1,0 +1,86 @@
+/* FP2級・3級の学習計画。記事ページの既存スタイルは変更しない。 */
+.fp-intro, .fp-plan, .fp-other {
+  --ink: #202951;
+  --accent: #006a57;
+  --gold: #ffdf77;
+  color: var(--ink);
+  box-sizing: border-box;
+  line-height: 1.6;
+}
+.fp-intro *, .fp-plan *, .fp-other * { box-sizing: border-box; margin: 0; }
+.fp-intro {
+  text-align: center;
+  padding: 22px 14px 20px;
+  background: linear-gradient(155deg, #ffe8a7, #ffd9cf);
+  border: 2px solid var(--ink);
+  border-radius: 24px;
+  box-shadow: 0 4px var(--ink);
+}
+.fp-intro img { display: block; margin: 0 auto 12px; width: 70px; height: 70px; border-radius: 16px; }
+.fp-intro h1 { font-size: clamp(20px, 6.5vw, 29px); letter-spacing: -.01em; text-wrap: balance; line-height: 1.38; color: var(--ink); }
+.fp-intro h1 span { display: block; font-size: 14px; margin-bottom: 2px; letter-spacing: .09em; }
+.fp-intro p { font-size: 15px; font-weight: 700; margin: 10px 0 0; }
+.fp-intro .fp-caption { font-size: 12px; margin-top: 9px; }
+.fp-link {
+  display: block;
+  width: 100%;
+  border-radius: 15px;
+  padding: 13px 8px;
+  margin: 16px auto 0;
+  background: var(--ink);
+  color: white;
+  text-decoration: none;
+  font-size: clamp(15px, 4vw, 17px);
+  font-weight: 800;
+  text-align: center;
+}
+.fp-link:hover, .fp-link:focus-visible { background: var(--accent); }
+.fp-plan {
+  margin: 24px auto 14px;
+  background: white;
+  border: 2px solid var(--ink);
+  border-radius: 22px;
+  padding: clamp(14px, 4vw, 22px);
+  box-shadow: 0 4px var(--ink);
+  scroll-margin-top: 16px;
+}
+.fp-plan h2 { font-size: 21px; text-align: left; border: none; padding: 0; margin: 0 0 14px; color: var(--ink); }
+.fp-plan h2 span { background: linear-gradient(transparent 65%, var(--gold) 65%); }
+.fp-plan label { display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: bold; }
+.fp-plan select {
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  padding: 8px;
+  line-height: 1.4;
+  min-height: 46px;
+  background: white;
+  color: var(--ink);
+  border: 1px solid #858ca1;
+  border-radius: 10px;
+  margin: 5px 0 12px;
+}
+.plan-days { font-size: 19px; color: var(--accent); }
+.fp-plan input { display: block; width: 100%; height: 36px; margin: 0; cursor: pointer; accent-color: var(--accent); }
+.fp-plan .plan-bounds { display: flex; justify-content: space-between; font-size: 12px; color: #49546e; }
+.fp-plan output { display: block; margin-top: 12px; padding: 13px 10px; background: #e8f7f1; border-radius: 12px; text-align: center; }
+.fp-plan output strong { display: block; color: var(--accent); line-height: 1.2; }
+.plan-number { font-size: 36px; font-weight: 900; font-variant-numeric: tabular-nums; margin: 0 4px; }
+.plan-detail { display: block; font-size: 14px; margin-top: 5px; }
+.fp-plan .plan-note { text-align: center; font-size: 13px; color: #414c68; margin-top: 12px; }
+.fp-plan .fp-link { margin-top: 9px; }
+.fp-other { display: flex; align-items: center; gap: 12px; padding: 15px 4px 8px; font-size: 14px; text-decoration: none; }
+.fp-other img { width: 46px; height: 46px; border-radius: 11px; flex: none; }
+.fp-other span { flex: 1; }
+.fp-other strong { display: block; font-size: 16px; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.fp-other::after { content: '→'; color: var(--accent); font-weight: 900; font-size: 22px; }
+.fp-plan :focus-visible, .fp-link:focus-visible, .fp-other:focus-visible { outline: 3px solid #1466c4; outline-offset: 3px; }
+.fp-first { max-width: 448px; margin-inline: auto; }
+@media (min-width: 800px) {
+  .fp-first { max-width: none; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; gap: 22px; }
+  .fp-first .fp-intro { display: flex; flex-direction: column; justify-content: center; }
+  .fp-first .fp-plan { margin: 0; }
+  .fp-first .fp-other { grid-column: 1/-1; margin-inline: auto; padding: 0; }
+  .fp-wide.wrap { max-width: 856px; }
+  .fp-wide .shot { flex-basis: 32%; }
+}

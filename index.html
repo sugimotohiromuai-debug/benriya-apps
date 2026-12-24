@@ -1,31 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>杉本ひろむ アプリ紹介</title>
-<meta name="description" content="杉本ひろむが作るiPhoneアプリの紹介ページ。資格勉強・暮らし・子育てアプリを紹介しています。">
-<link rel="stylesheet" href="fp3/style.css">
+<title>杉本ひろむのアプリ一覧｜資格学習・暮らし・趣味のiPhoneアプリ</title>
+<meta name="description" content="FP3級とFP2級の問題集、ポーカーGTO検定、こども運動会など、杉本ひろむのiPhoneアプリ15本を目的別に紹介。無料で試せる範囲や実際の画面を確認できます。">
+<link rel="canonical" href="https://sugimotohiromuai-debug.github.io/benriya-apps/">
+<link rel="stylesheet" href="catalog/catalog.css">
+<script defer src="catalog/filter.js"></script>
 </head>
 <body>
-<header class="site">杉本ひろむ アプリ紹介</header>
-<div class="wrap">
-  <section class="hero">
-    <h1>アプリ紹介</h1>
-    <p class="lead">資格勉強・暮らし・子育て。<br>毎日使えるアプリを作っています。</p>
-  </section>
-  <div class="point"><h3><a href="fp3/index.html">最新2026年FP3級</a></h3><p>全660問・毎日のミッション10問</p></div>
-  <div class="point"><h3><a href="fp2/index.html">最新2026年FP2級</a></h3><p>四択演習・模試20セット</p></div>
-  <div class="point"><h3><a href="touroku-hanbaisha/index.html">登録販売者</a></h3><p>全1,200問・足切り対策</p></div>
-  <div class="point"><h3><a href="takken/index.html">宅建</a></h3><p>425問・50問模試</p></div>
-  <div class="point"><h3><a href="it-passport/index.html">ITパスポート</a></h3><p>600問・合格ナビ</p></div>
-  <div class="point"><h3><a href="otosanai-drill/index.html">落とさないドリル</a></h3><p>危険物乙4・物理化学の足切り対策</p></div>
-  <div class="point"><h3><a href="boat-motor/index.html">ボートモーター分析</a></h3><p>全国24場のモーター成績</p></div>
-  <div class="point"><h3><a href="pachislot/index.html">パチスロ期待値ナビ</a></h3><p>期待値と稼働記録</p></div>
-  <div class="point"><h3><a href="fitcare/index.html">フィットケア</a></h3><p>小規模介護施設の申し送り共有</p></div>
-  <div class="point"><h3><a href="kodomo-undokai/index.html">こども運動会</a></h3><p>8種目の親子ゲーム</p></div>
-  <div class="point"><h3><a href="dare-ni-mo-misenai/index.html">誰にも見せない</a></h3><p>写真を自分だけの場所へ</p></div>
-  <footer><p>運営：杉本ひろむ</p></footer>
+<header><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>杉本ひろむのアプリ</header>
+<main>
+<a class="focus" href="fp-guide/index.html">
+  <div><span class="eyebrow">学習ガイド　／　2027年度版</span>
+    <h1>FP3級とFP2級、<wbr>どこまで無料？</h1>
+    <p>学科・実技の収録範囲を比べて、1日に解く問題数を計算できます。</p>
+    <span class="more">2つのアプリを比較する <span aria-hidden="true">→</span></span>
+  </div>
+  <div class="books" aria-hidden="true"><img src="fp3/img/icon.jpg" alt=""><img src="fp2/img/icon.png" alt=""></div>
+</a>
+<div class="tools"><h2>アプリを探す</h2><output aria-live="polite" hidden>15件</output>
+  <div class="search" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg>
+  <input type="search" aria-label="アプリ名やキーワードで検索" placeholder="アプリ名・キーワード" autocomplete="off"></div>
 </div>
+<div class="filters" hidden><div role="group" aria-label="分類で絞り込み"><button aria-pressed="true">すべて</button><button aria-pressed="false">学習・資格</button><button aria-pressed="false">暮らし・家族</button><button aria-pressed="false">趣味・記録</button></div></div>
+<div id="empty" hidden>一致するアプリがありません。<button type="button">条件をクリア</button></div>
+<section><h3>学習・資格</h3><div class="list">
+  <a href="fp3/index.html" data-keywords="FP 3級 試験 ファイナンシャルプランナー CBT"><img loading="lazy" src="fp3/img/icon.jpg" width="64" height="64" alt=""><div><strong>FP3級 試験対策</strong><span>学科と実技の全660問。模試と復習も。</span></div></a>
+  <a href="fp2/index.html" data-keywords="FP 2級 試験 ファイナンシャルプランナー"><img loading="lazy" src="fp2/img/icon.png" width="64" height="64" alt=""><div><strong>FP2級 一問一答・問題集</strong><span>学科1,200問を無料で演習。</span></div></a>
+  <a href="it-passport/index.html" data-keywords="Iパス iパス アイパス"><img loading="lazy" src="it-passport/img/icon-opt.jpg" width="64" height="64" alt=""><div><strong>ITパスポート</strong><span>全640問。今日の10問と100問模試。</span></div></a>
+  <a href="touroku-hanbaisha/index.html" data-keywords="登販"><img loading="lazy" src="catalog/touroku-hanbaisha.png" width="64" height="64" alt=""><div><strong>登録販売者</strong><span>全5章の一問一答と模試で足切り対策。</span></div></a>
+  <a href="takken/index.html" data-keywords="宅地建物取引士"><img loading="lazy" src="takken/img/icon.png" width="64" height="64" alt=""><div><strong>宅建試験対策</strong><span>おすすめ10問で始める宅建の学習。</span></div></a>
+  <a href="otosanai-drill/index.html" data-keywords="落とさないドリル 乙四 危険物取扱者"><img loading="lazy" src="catalog/otosanai-drill.png" width="64" height="64" alt=""><div><strong>危険物乙4 物化ドリル</strong><span>物理と化学を短いドリルで復習。</span></div></a>
+  <a href="https://sugimoto-hiromu.github.io/nyugakuquest-legal/pr/" data-keywords="英語 中学生 小学生"><img loading="lazy" src="catalog/english.png" width="64" height="64" alt=""><div><strong>中学入学クエスト</strong><span>小6から始める英単語900語の冒険。</span></div></a>
+</div></section>
+<section><h3>暮らし・家族</h3><div class="list">
+  <a href="kodomo-undokai/index.html" data-keywords="子供 ゲーム かけっこ 親子"><img loading="lazy" src="catalog/kodomo-undokai.png" width="64" height="64" alt=""><div><strong>こども運動会</strong><span>広告も課金もなし。おうちで遊べる8種目。</span></div></a>
+  <a href="print-hisho/index.html" data-keywords="学校 保育園 集金"><img loading="lazy" src="catalog/print-hisho.png" width="64" height="64" alt=""><div><strong>プリント秘書</strong><span>学校プリントから提出期限と持ち物を整理。</span></div></a>
+  <a href="petmed/index.html" data-keywords="薬 お薬 病院"><img loading="lazy" src="catalog/petmed.png" width="64" height="64" alt=""><div><strong>ペットのおくすり手帳</strong><span>犬や猫の投薬と通院を記録。</span></div></a>
+  <a href="dare-ni-mo-misenai/index.html" data-keywords="ロック 秘密"><img loading="lazy" src="dare-ni-mo-misenai/img/icon-opt.jpg" width="64" height="64" alt=""><div><strong>誰にも見せない</strong><span>写真や動画を鍵付きの保管庫へ。</span></div></a>
+  <a href="fitcare/index.html" data-keywords="デイサービス グループホーム"><img loading="lazy" src="fitcare/img/icon.png" width="64" height="64" alt=""><div><strong>フィットケア</strong><span>介護施設での申し送りや担当業務を共有。</span></div></a>
+</div></section>
+<section><h3>趣味・記録</h3><div class="list">
+  <a href="poker-gto-kentei/index.html" data-keywords="初心者 ICM トーナメント poker プリフロップ"><img loading="lazy" src="catalog/poker-gto-kentei.png" width="64" height="64" alt=""><div><strong>ポーカーGTO検定</strong><span>テキサスホールデムの場面判断を10階級で。</span></div></a>
+  <a href="pachislot/index.html" data-keywords="スロット スマスロ 収支"><img loading="lazy" src="catalog/pachislot.png" width="64" height="64" alt=""><div><strong>パチスロ期待値ナビ</strong><span>天井の情報と稼働記録をひとつに。</span></div></a>
+  <a href="boat-motor/index.html" data-keywords="ボートモーター分析 ボートレース 2連対率"><img loading="lazy" src="boat-motor/img/icon.jpg" width="64" height="64" alt=""><div><strong>競艇モーター分析</strong><span>全国24場のモーター成績を比較。</span></div></a>
+</div></section>
+</main>
+<footer>運営　杉本ひろむ</footer>
 </body>
 </html>
